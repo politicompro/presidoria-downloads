@@ -1,7 +1,5 @@
-# Signaler un problème de sécurité
+# Sécurité et assistance
 
-Écrire à contact@presidoria.fr avec la version et une description minimale reproductible. Éviter la publication de détails exploitables avant prise en compte.
+Signalez les incidents à contact@presidoria.fr avec version, Windows, étape et message expurgé. Aucun mot de passe, lien Auth, fichier d'identité ou ancre de sauvegarde. Ne publiez pas de donnée personnelle dans une issue.
 
-Ne jamais envoyer de mot de passe, de lien de confirmation/récupération, de jeton ou de clé. Ne pas utiliser les comptes ou données d'autres joueurs pour démontrer un problème. Si des données personnelles sont concernées, signaler leur catégorie sans les recopier.
-
-Pour une archive retirée ou une empreinte incorrecte : interrompre son utilisation et consulter https://presidoria.fr/telecharger/. Ne désactiver aucune protection Windows et ne télécharger aucun correctif depuis une source non officielle.
+Le jeu est hors ligne, sans compte ni paiement. Ne désactivez aucune protection Windows et ne supprimez pas le marquage Internet. En cas de blocage, arrêtez et contactez l'assistance. Vérifiez le SHA-256 indiqué pour le paquet exact. Les fichiers locaux de progression ne sont ni récupérés ni effacés à distance.
