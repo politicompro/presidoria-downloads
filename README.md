@@ -4,9 +4,9 @@ Jeu gratuit de stratégie et de collection, exclusivement hors ligne, sans compt
 
 Téléchargez seulement la version officiellement annoncée, vérifiez son SHA-256 et extrayez tous les fichiers. Conservez Smart App Control, SmartScreen et votre antivirus. Arrêtez en cas de blocage. Aucun code source propriétaire n'est distribué.
 
-Archive : Presidoria_win64_1.0.1-offline.zip — 453105258 octets.
+Archive : Presidoria_win64_1.0.1-offline.zip — 453105272 octets.
 
-SHA-256 : 2e1f02f67605b67e572c5d2c393be9184ecf30bf47fdcdfa27a67d911fda77f9.
+SHA-256 : 104d5db31e9e7b23d8f6ddca041f26b6b44421d7f173efe4e6a0b727ac8084c1.
 
 Six effets originaux ; autres emplacements audio provisoirement silencieux. Aucune musique historique Suno/Pixabay distribuée. Voir les crédits, conditions, confidentialité et licences du paquet. Aucune date de sortie connectée ni migration automatique promise.
 
